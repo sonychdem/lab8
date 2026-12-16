@@ -1,0 +1,41 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Олександр Коваленко",
+      "email": "o.kovalenko@vntu.edu.ua",
+      "group": "1КН-22б",
+      "city": "Вінниця"
+    },
+    {
+      "id": 2,
+      "name": "Марія Бондаренко",
+      "email": "m.bondarenko@vntu.edu.ua",
+      "group": "2КН-22б",
+      "city": "Київ"
+    },
+    {
+      "id": 3,
+      "name": "Дмитро Шевченко",
+      "email": "d.shevchenko@vntu.edu.ua",
+      "group": "1КН-22б",
+      "city": "Львів"
+    }
+  ],
+  "teachers": [
+    {
+      "id": 101,
+      "name": "Ігор Петренко",
+      "email": "i.petrenko@vntu.edu.ua",
+      "department": "Кафедра КН",
+      "city": "Вінниця"
+    },
+    {
+      "id": 102,
+      "name": "Олена Сидоренко",
+      "email": "o.sydorenko@vntu.edu.ua",
+      "department": "Кафедра ПЗ",
+      "city": "Вінниця"
+    }
+  ]
+}
